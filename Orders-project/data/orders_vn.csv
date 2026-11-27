@@ -1,0 +1,7 @@
+order_id,customer_id,product,quantity,unit_price,order_date
+2001,C101,Ban phim co,2,1500000,15/03/2026
+2002,C102,Chuot khong day,1,450000,16/03/2026
+2003,C103,Man hinh 27 inch,3,5200000,17/03/2026
+2001,C104,Tai nghe,1,800000,18/03/2026
+2005,C105,Lot chuot,5,50000,31/02/2026
+2006,,Cap USB-C,2,120000,20/03/2026

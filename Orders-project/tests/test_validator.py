@@ -46,6 +46,19 @@ class TestOrderValidator(unittest.TestCase):
         errors = validate_row(row, self.seen_order_ids)
         self.assertIn("duplicate order_id (1002)", errors)
 
+    def test_allow_duplicates_enabled(self):
+        self.seen_order_ids.add("1002")
+        row = {
+            "order_id": "1002",
+            "customer_id": "C002",
+            "product": "Mouse",
+            "quantity": "1",
+            "unit_price": "25.00",
+            "order_date": "2026-01-06",
+        }
+        errors = validate_row(row, self.seen_order_ids, allow_duplicates=True)
+        self.assertEqual(errors, [])
+
     def test_invalid_quantity(self):
         # Quantity string khong phai so nguyen
         row_str = {
@@ -81,6 +94,21 @@ class TestOrderValidator(unittest.TestCase):
         }
         errors_zero = validate_row(row_zero, self.seen_order_ids)
         self.assertIn("quantity must be greater than 0", errors_zero)
+
+    def test_custom_min_quantity(self):
+        row = {
+            "order_id": "1011",
+            "customer_id": "C011",
+            "product": "Cable",
+            "quantity": "2",
+            "unit_price": "10.00",
+            "order_date": "2026-01-10",
+        }
+        errors_fail = validate_row(row, self.seen_order_ids, min_quantity=3)
+        self.assertIn("quantity must be >= 3", errors_fail)
+
+        errors_pass = validate_row(row, set(), min_quantity=2)
+        self.assertEqual(errors_pass, [])
 
     def test_invalid_unit_price(self):
         # Gia khong phai so
@@ -119,6 +147,21 @@ class TestOrderValidator(unittest.TestCase):
         errors_zero = validate_row(row_zero, self.seen_order_ids)
         self.assertEqual(errors_zero, [])
 
+    def test_custom_min_price(self):
+        row = {
+            "order_id": "1012",
+            "customer_id": "C012",
+            "product": "Mousepad",
+            "quantity": "1",
+            "unit_price": "5.00",
+            "order_date": "2026-01-10",
+        }
+        errors_fail = validate_row(row, self.seen_order_ids, min_price=10.0)
+        self.assertIn("unit_price must be >= 10", errors_fail)
+
+        errors_pass = validate_row(row, set(), min_price=5.0)
+        self.assertEqual(errors_pass, [])
+
     def test_invalid_order_date(self):
         # Sai format hoac ngay khong co that
         row_date = {
@@ -131,6 +174,21 @@ class TestOrderValidator(unittest.TestCase):
         }
         errors_date = validate_row(row_date, self.seen_order_ids)
         self.assertTrue(any("order_date is invalid" in e for e in errors_date))
+
+    def test_custom_date_format(self):
+        row_vn = {
+            "order_id": "1013",
+            "customer_id": "C013",
+            "product": "Laptop",
+            "quantity": "1",
+            "unit_price": "1200.00",
+            "order_date": "15/03/2026",
+        }
+        errors_pass = validate_row(row_vn, set(), date_format="%d/%m/%Y")
+        self.assertEqual(errors_pass, [])
+
+        errors_fail = validate_row(row_vn, set(), date_format="%Y-%m-%d")
+        self.assertTrue(any("order_date is invalid" in e for e in errors_fail))
 
     def test_extra_columns(self):
         row = {
