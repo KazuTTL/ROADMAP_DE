@@ -1,0 +1,9 @@
+{
+    "match_id": "MC-CHE-02",
+    "opponent": "Chelsea",
+    "date": "2026-09-27",
+    "players": [
+        {"name": "Phil Foden", "goals": 1, "assists": 1, "minutes": 78},
+        {"name": "Erling Haaland", "goals": 2, "assists": 0, "minutes": 90}
+    ]
+}

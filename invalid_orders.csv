@@ -1,0 +1,7 @@
+order_id,customer_id,product,quantity,unit_price,order_date,error_reason
+1003,C003,Keyboard,abc,45.00,2026-01-06,quantity is not an integer
+1004,,Monitor,1,300.00,2026-01-07,customer_id is empty
+1005,C005,Webcam,-3,60.00,2026-01-08,quantity must be greater than 0
+1006,C006,Headset,2,,2026-01-08,unit_price is not a number
+1007,C007,Dock,1,150.00,2026-13-45,order_date is invalid (expected YYYY-MM-DD)
+1002,C009,Cable,5,5.00,2026-01-10,duplicate order_id (1002)

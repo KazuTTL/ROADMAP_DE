@@ -1,0 +1,9 @@
+{
+    "match_id": "MC-ARS-01",
+    "opponent": "Arsenal",
+    "date": "2026-09-20",
+    "players": [
+        {"name": "Erling Haaland", "goals": 1, "assists": 0, "minutes": 90},
+        {"name": "Kevin De Bruyne", "goals": 0, "assists": 2, "minutes": 85}
+    ]
+}

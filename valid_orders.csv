@@ -1,0 +1,7 @@
+order_id,customer_id,product,quantity,unit_price,order_date
+1001,C001,Laptop,1,1200.50,2026-01-05
+1002,C002,Mouse,2,25.00,2026-01-06
+1008,C008,Mouse,3,25.00,2026-01-09
+1010,C010,Laptop,1,1200.50,2026-01-10
+1011,C011,Mouse,2,25.00,2026-01-11
+1012,C012,Monitor,1,300.00,2026-01-12
