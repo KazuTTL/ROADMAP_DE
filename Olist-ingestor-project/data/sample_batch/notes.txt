@@ -1,0 +1,2 @@
+Ghi chu van ban khong phai du lieu CSV hay JSON.
+Bo quet pathlib can bo qua file nay an toan.

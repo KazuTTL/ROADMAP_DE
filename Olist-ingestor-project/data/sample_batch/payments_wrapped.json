@@ -1,0 +1,27 @@
+{
+  "source": "payment_gateway",
+  "exported_at": "2018-08-15T00:00:00Z",
+  "records": [
+    {
+      "order_id": "api_ord_0001",
+      "payment_sequential": 1,
+      "payment_type": "credit_card",
+      "payment_installments": 3,
+      "payment_value": 149.9
+    },
+    {
+      "order_id": "api_ord_0002",
+      "payment_sequential": 1,
+      "payment_type": "boleto",
+      "payment_installments": 1,
+      "payment_value": 55.0
+    },
+    {
+      "order_id": "api_ord_0003",
+      "payment_sequential": 0,
+      "payment_type": "voucher",
+      "payment_installments": 1,
+      "payment_value": -25.5
+    }
+  ]
+}

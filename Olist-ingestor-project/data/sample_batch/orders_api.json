@@ -1,0 +1,42 @@
+[
+  {
+    "order_id": "api_ord_0001",
+    "customer_id": "cust_api_01",
+    "order_status": "delivered",
+    "order_purchase_timestamp": "2018-08-10 10:15:00",
+    "order_approved_at": "2018-08-10 10:30:00",
+    "order_delivered_carrier_date": "2018-08-11 14:00:00",
+    "order_delivered_customer_date": "2018-08-15 16:45:00",
+    "order_estimated_delivery_date": "2018-08-20 00:00:00"
+  },
+  {
+    "order_id": "api_ord_0002",
+    "customer_id": "cust_api_02",
+    "order_status": "canceled",
+    "order_purchase_timestamp": "2018-08-11 09:00:00",
+    "order_approved_at": null,
+    "order_delivered_carrier_date": "",
+    "order_delivered_customer_date": null,
+    "order_estimated_delivery_date": "2018-08-25 00:00:00"
+  },
+  {
+    "order_id": "api_ord_0003",
+    "customer_id": "",
+    "order_status": "processing",
+    "order_purchase_timestamp": "2018-08-12 11:20:00",
+    "order_approved_at": "2018-08-12 11:30:00",
+    "order_delivered_carrier_date": "",
+    "order_delivered_customer_date": "",
+    "order_estimated_delivery_date": "2018-08-28 00:00:00"
+  },
+  {
+    "order_id": "api_ord_0004",
+    "customer_id": "cust_api_04",
+    "order_status": "shipped",
+    "order_purchase_timestamp": "2018-99-99 00:00:00",
+    "order_approved_at": "2018-08-13 08:15:00",
+    "order_delivered_carrier_date": "2018-08-14 12:00:00",
+    "order_delivered_customer_date": "",
+    "order_estimated_delivery_date": "2018-08-30 00:00:00"
+  }
+]

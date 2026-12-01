@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batch-ingestor"
+version = "0.1.0"
+description = "Parameterized batch CSV/JSON ingestion and validation tool for Olist E-Commerce data"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Data Engineering Learner" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0"
+]
+
+[project.scripts]
+batch-ingestor = "batch_ingestor.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["batch_ingestor*"]
