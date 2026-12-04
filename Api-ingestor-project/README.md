@@ -14,14 +14,12 @@ Api-ingestor-project/
 ├── .gitignore
 ├── README.md
 ├── simple_api_fetch.py    # Script kéo dữ liệu phân trang từ DummyJSON API
-├── fetch_frankfurter.py   # Script kéo tỷ giá lịch sử BRL -> USD từ Frankfurter API
 ├── DummyJson/
 │   └── non200.py          # Thử nghiệm retry/backoff và xử lý các HTTP status code
 └── output/
     ├── .gitkeep
     ├── pages/             # Lưu raw JSON từng trang từ DummyJSON
-    ├── *_raw.json         # Dữ liệu DummyJSON tổng hợp kèm metadata
-    └── frankfurter/       # Raw JSON theo năm + bảng tỷ giá phẳng JSON/CSV cho Olist
+    └── *_raw.json         # Dữ liệu DummyJSON tổng hợp kèm metadata
 ```
 
 ## Cách chạy (từ thư mục `Api-ingestor-project`)
@@ -35,9 +33,6 @@ Api-ingestor-project/
 
 # 3. Kéo thử tài nguyên khác của DummyJSON (ví dụ users hoặc carts)
 ..\venv\Scripts\python.exe simple_api_fetch.py --resource users --limit 20
-
-# 4. Kéo tỷ giá lịch sử BRL -> USD (2016-09-01 đến 2018-10-31) phục vụ Olist
-..\venv\Scripts\python.exe fetch_frankfurter.py
 ```
 
 ## Bước tiếp theo

@@ -98,6 +98,35 @@ class TestSchemaInferenceAndValidator(unittest.TestCase):
         self.assertEqual(validate_row(prod_optional_empty, prod_schema, strict=False), [])
         self.assertTrue(len(validate_row(prod_optional_empty, prod_schema, strict=True)) >= 8)
 
+    def test_exchange_rates_validation(self):
+        schema = TABLE_SCHEMAS["exchange_rates"]
+        valid_rate = {
+            "rate_date": "2017-05-10",
+            "base_currency": "BRL",
+            "target_currency": "USD",
+            "rate": "0.315",
+        }
+        self.assertEqual(validate_row(valid_rate, schema), [])
+
+        bad_rate = {
+            "rate_date": "2017/05/10",
+            "base_currency": "",
+            "target_currency": "USD",
+            "rate": "0",
+        }
+        errors = validate_row(bad_rate, schema)
+        self.assertIn("base_currency is empty", errors)
+        self.assertIn("rate must be > 0", errors)
+        self.assertTrue(any("rate_date is invalid" in e for e in errors))
+
+        nan_rate = {
+            "rate_date": "2017-05-10",
+            "base_currency": "BRL",
+            "target_currency": "USD",
+            "rate": "nan",
+        }
+        self.assertIn("rate is not a number", validate_row(nan_rate, schema))
+
 
 if __name__ == "__main__":
     unittest.main()

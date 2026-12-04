@@ -85,6 +85,38 @@ def build_parser(defaults: Optional[IngestConfig] = None) -> argparse.ArgumentPa
         help="Chay kiem tra va in thong ke, khong ghi file ra output",
     )
     parser.add_argument(
+        "--fetch-rates",
+        action="store_true",
+        default=cfg.fetch_rates,
+        help="Keo ty gia lich su tu Frankfurter API vao input-dir truoc khi ingest",
+    )
+    parser.add_argument(
+        "--rate-base",
+        default=cfg.rate_base,
+        help=f"Dong tien goc cho Frankfurter API (mac dinh: {cfg.rate_base})",
+    )
+    parser.add_argument(
+        "--rate-target",
+        default=cfg.rate_target,
+        help=f"Dong tien quy doi cho Frankfurter API (mac dinh: {cfg.rate_target})",
+    )
+    parser.add_argument(
+        "--rate-start-date",
+        default=cfg.rate_start_date,
+        help=f"Ngay bat dau keo ty gia YYYY-MM-DD (mac dinh: {cfg.rate_start_date})",
+    )
+    parser.add_argument(
+        "--rate-end-date",
+        default=cfg.rate_end_date,
+        help=f"Ngay ket thuc keo ty gia YYYY-MM-DD (mac dinh: {cfg.rate_end_date})",
+    )
+    parser.add_argument(
+        "--api-timeout",
+        type=float,
+        default=cfg.api_timeout,
+        help=f"Thoi gian cho toi da cho HTTP request tinh bang giay (mac dinh: {cfg.api_timeout})",
+    )
+    parser.add_argument(
         "-v",
         "--verbose",
         action="store_true",
@@ -111,6 +143,12 @@ def config_from_args(args: argparse.Namespace) -> IngestConfig:
         strict=args.strict,
         fail_fast=args.fail_fast,
         dry_run=args.dry_run,
+        fetch_rates=args.fetch_rates,
+        rate_base=args.rate_base,
+        rate_target=args.rate_target,
+        rate_start_date=args.rate_start_date,
+        rate_end_date=args.rate_end_date,
+        api_timeout=args.api_timeout,
     )
 
 

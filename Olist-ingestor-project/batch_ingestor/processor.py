@@ -15,6 +15,7 @@ from .config import (
     TableSchema,
 )
 from .discovery import discover_files
+from .frankfurter import FrankfurterAPIError, fetch_exchange_rates
 from .readers import FileReadError, open_record_stream
 from .validator import infer_table_name, normalize_cell, validate_row
 
@@ -88,6 +89,53 @@ def ingest_folder(config: Optional[IngestConfig] = None) -> dict[str, Any]:
     """Quet thu muc dau vao, doc CSV/JSON, kiem tra hop le va xuat bao cao JSON."""
     cfg = config if config is not None else IngestConfig()
     start_ts = time.perf_counter()
+    api_report: Optional[dict[str, Any]] = None
+    api_failed = False
+
+    if cfg.fetch_rates:
+        try:
+            api_report = fetch_exchange_rates(
+                base_currency=cfg.rate_base,
+                target_currency=cfg.rate_target,
+                start_date=cfg.rate_start_date,
+                end_date=cfg.rate_end_date,
+                input_dir=cfg.input_dir,
+                raw_api_dir=cfg.raw_api_dir,
+                timeout=cfg.api_timeout,
+                dry_run=cfg.dry_run,
+            )
+        except FrankfurterAPIError as exc:
+            api_failed = True
+            api_report = {
+                "status": "FAILED",
+                "error_code": exc.code,
+                "error_message": exc.message,
+                "base_currency": cfg.rate_base,
+                "target_currency": cfg.rate_target,
+                "start_date": cfg.rate_start_date,
+                "end_date": cfg.rate_end_date,
+            }
+            logger.error("Loi keo ty gia Frankfurter [%s]: %s", exc.code, exc.message)
+            if cfg.fail_fast:
+                return {
+                    "status": "FAILED",
+                    "error": exc.message,
+                    "api_ingestion": api_report,
+                    "summary": {
+                        "files_discovered": 0,
+                        "files_ignored": 0,
+                        "files_succeeded": 0,
+                        "files_skipped": 0,
+                        "files_failed": 0,
+                        "total_rows": 0,
+                        "valid_rows": 0,
+                        "invalid_rows": 0,
+                        "duration_seconds": round(time.perf_counter() - start_ts, 4),
+                    },
+                    "tables": {},
+                    "files": [],
+                    "ignored_files": [],
+                }
 
     try:
         discovery = discover_files(
@@ -100,6 +148,7 @@ def ingest_folder(config: Optional[IngestConfig] = None) -> dict[str, Any]:
         return {
             "status": "FAILED",
             "error": str(exc),
+            "api_ingestion": api_report,
             "summary": {
                 "files_discovered": 0,
                 "files_ignored": 0,
@@ -259,7 +308,7 @@ def ingest_folder(config: Optional[IngestConfig] = None) -> dict[str, Any]:
             file_reports.append(file_entry)
 
     duration = round(time.perf_counter() - start_ts, 4)
-    overall_status = "FAILED" if aborted else "SUCCESS"
+    overall_status = "FAILED" if (aborted or api_failed) else "SUCCESS"
 
     report: dict[str, Any] = {
         "run_timestamp": datetime.now(timezone.utc).isoformat(),
@@ -274,7 +323,9 @@ def ingest_folder(config: Optional[IngestConfig] = None) -> dict[str, Any]:
             "strict": cfg.strict,
             "fail_fast": cfg.fail_fast,
             "dry_run": cfg.dry_run,
+            "fetch_rates": cfg.fetch_rates,
         },
+        "api_ingestion": api_report,
         "summary": {
             "files_discovered": len(discovery.matched_files),
             "files_ignored": len(ignored_labels),

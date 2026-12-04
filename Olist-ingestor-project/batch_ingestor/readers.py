@@ -5,7 +5,16 @@ import json
 from pathlib import Path
 from typing import Any, Iterator, Optional
 
-JSON_RECORD_KEYS = ("records", "data", "items", "orders", "payments", "customers", "products")
+JSON_RECORD_KEYS = (
+    "records",
+    "data",
+    "items",
+    "orders",
+    "payments",
+    "customers",
+    "products",
+    "exchange_rates",
+)
 
 
 class FileReadError(Exception):

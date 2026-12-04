@@ -6,9 +6,14 @@ from typing import Optional
 BASE_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_INPUT_DIR = BASE_DIR / "data"
 DEFAULT_OUTPUT_DIR = BASE_DIR / "output"
+DEFAULT_RAW_API_DIR = BASE_DIR / "raw_api" / "frankfurter"
 SUPPORTED_EXTENSIONS = {".csv", ".json"}
 TIMESTAMP_FORMAT = "%Y-%m-%d %H:%M:%S"
+DATE_FORMAT = "%Y-%m-%d"
 REPORT_FILENAME = "ingestion_report.json"
+FRANKFURTER_BASE_URL = "https://api.frankfurter.dev/v1"
+DEFAULT_RATE_START_DATE = "2016-09-01"
+DEFAULT_RATE_END_DATE = "2018-10-31"
 
 
 def _env_bool(var_name: str, default: bool = False) -> bool:
@@ -29,7 +34,9 @@ class TableSchema:
     positive_int_columns: tuple[str, ...] = ()
     non_negative_int_columns: tuple[str, ...] = ()
     non_negative_float_columns: tuple[str, ...] = ()
+    positive_float_columns: tuple[str, ...] = ()
     timestamp_columns: tuple[str, ...] = ()
+    date_columns: tuple[str, ...] = ()
     strict_required_values: tuple[str, ...] = ()
     filename_hints: tuple[str, ...] = ()
 
@@ -167,6 +174,24 @@ TABLE_SCHEMAS: dict[str, TableSchema] = {
         ),
         filename_hints=("products", "product"),
     ),
+    "exchange_rates": TableSchema(
+        name="exchange_rates",
+        required_columns=(
+            "rate_date",
+            "base_currency",
+            "target_currency",
+            "rate",
+        ),
+        non_empty_columns=(
+            "rate_date",
+            "base_currency",
+            "target_currency",
+            "rate",
+        ),
+        positive_float_columns=("rate",),
+        date_columns=("rate_date",),
+        filename_hints=("exchange_rates", "frankfurter"),
+    ),
 }
 
 
@@ -191,11 +216,21 @@ class IngestConfig:
     )
     fail_fast: bool = False
     dry_run: bool = False
+    fetch_rates: bool = False
+    rate_base: str = "BRL"
+    rate_target: str = "USD"
+    rate_start_date: str = DEFAULT_RATE_START_DATE
+    rate_end_date: str = DEFAULT_RATE_END_DATE
+    raw_api_dir: Path = field(default_factory=lambda: DEFAULT_RAW_API_DIR)
+    api_timeout: float = 10.0
 
     def __post_init__(self) -> None:
         self.input_dir = Path(self.input_dir)
         self.output_dir = Path(self.output_dir)
+        self.raw_api_dir = Path(self.raw_api_dir)
         self.formats = tuple(fmt.lower().lstrip(".") for fmt in self.formats)
+        self.rate_base = self.rate_base.strip().upper()
+        self.rate_target = self.rate_target.strip().upper()
 
     @property
     def allowed_extensions(self) -> set[str]:

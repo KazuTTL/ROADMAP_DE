@@ -1,0 +1,3341 @@
+{
+  "source": "Frankfurter API",
+  "fetched_at_utc": "2026-12-01T07:57:49.809793+00:00",
+  "base_currency": "BRL",
+  "target_currency": "USD",
+  "requested_start_date": "2016-09-01",
+  "requested_end_date": "2018-10-31",
+  "total_records": 555,
+  "records": [
+    {
+      "rate_date": "2016-09-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30939
+    },
+    {
+      "rate_date": "2016-09-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30625
+    },
+    {
+      "rate_date": "2016-09-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30768
+    },
+    {
+      "rate_date": "2016-09-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30619
+    },
+    {
+      "rate_date": "2016-09-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31263
+    },
+    {
+      "rate_date": "2016-09-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31393
+    },
+    {
+      "rate_date": "2016-09-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30827
+    },
+    {
+      "rate_date": "2016-09-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30397
+    },
+    {
+      "rate_date": "2016-09-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30555
+    },
+    {
+      "rate_date": "2016-09-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3024
+    },
+    {
+      "rate_date": "2016-09-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3006
+    },
+    {
+      "rate_date": "2016-09-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30346
+    },
+    {
+      "rate_date": "2016-09-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30639
+    },
+    {
+      "rate_date": "2016-09-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30664
+    },
+    {
+      "rate_date": "2016-09-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30855
+    },
+    {
+      "rate_date": "2016-09-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31269
+    },
+    {
+      "rate_date": "2016-09-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3121
+    },
+    {
+      "rate_date": "2016-09-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30836
+    },
+    {
+      "rate_date": "2016-09-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30982
+    },
+    {
+      "rate_date": "2016-09-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30847
+    },
+    {
+      "rate_date": "2016-09-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30912
+    },
+    {
+      "rate_date": "2016-09-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30823
+    },
+    {
+      "rate_date": "2016-10-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30861
+    },
+    {
+      "rate_date": "2016-10-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31162
+    },
+    {
+      "rate_date": "2016-10-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30821
+    },
+    {
+      "rate_date": "2016-10-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30893
+    },
+    {
+      "rate_date": "2016-10-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3087
+    },
+    {
+      "rate_date": "2016-10-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31098
+    },
+    {
+      "rate_date": "2016-10-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31091
+    },
+    {
+      "rate_date": "2016-10-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31257
+    },
+    {
+      "rate_date": "2016-10-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31236
+    },
+    {
+      "rate_date": "2016-10-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3144
+    },
+    {
+      "rate_date": "2016-10-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3128
+    },
+    {
+      "rate_date": "2016-10-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31343
+    },
+    {
+      "rate_date": "2016-10-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31312
+    },
+    {
+      "rate_date": "2016-10-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31708
+    },
+    {
+      "rate_date": "2016-10-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31701
+    },
+    {
+      "rate_date": "2016-10-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31845
+    },
+    {
+      "rate_date": "2016-10-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32097
+    },
+    {
+      "rate_date": "2016-10-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32071
+    },
+    {
+      "rate_date": "2016-10-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31893
+    },
+    {
+      "rate_date": "2016-10-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31348
+    },
+    {
+      "rate_date": "2016-10-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31422
+    },
+    {
+      "rate_date": "2016-11-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31286
+    },
+    {
+      "rate_date": "2016-11-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30848
+    },
+    {
+      "rate_date": "2016-11-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30974
+    },
+    {
+      "rate_date": "2016-11-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30817
+    },
+    {
+      "rate_date": "2016-11-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31209
+    },
+    {
+      "rate_date": "2016-11-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31213
+    },
+    {
+      "rate_date": "2016-11-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30991
+    },
+    {
+      "rate_date": "2016-11-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3042
+    },
+    {
+      "rate_date": "2016-11-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29306
+    },
+    {
+      "rate_date": "2016-11-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29007
+    },
+    {
+      "rate_date": "2016-11-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2909
+    },
+    {
+      "rate_date": "2016-11-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29089
+    },
+    {
+      "rate_date": "2016-11-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29321
+    },
+    {
+      "rate_date": "2016-11-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29485
+    },
+    {
+      "rate_date": "2016-11-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29806
+    },
+    {
+      "rate_date": "2016-11-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2991
+    },
+    {
+      "rate_date": "2016-11-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29565
+    },
+    {
+      "rate_date": "2016-11-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29374
+    },
+    {
+      "rate_date": "2016-11-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29104
+    },
+    {
+      "rate_date": "2016-11-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29486
+    },
+    {
+      "rate_date": "2016-11-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2937
+    },
+    {
+      "rate_date": "2016-11-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29445
+    },
+    {
+      "rate_date": "2016-12-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29038
+    },
+    {
+      "rate_date": "2016-12-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28833
+    },
+    {
+      "rate_date": "2016-12-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2889
+    },
+    {
+      "rate_date": "2016-12-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29139
+    },
+    {
+      "rate_date": "2016-12-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29432
+    },
+    {
+      "rate_date": "2016-12-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29405
+    },
+    {
+      "rate_date": "2016-12-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29482
+    },
+    {
+      "rate_date": "2016-12-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29472
+    },
+    {
+      "rate_date": "2016-12-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30035
+    },
+    {
+      "rate_date": "2016-12-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30203
+    },
+    {
+      "rate_date": "2016-12-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29517
+    },
+    {
+      "rate_date": "2016-12-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29757
+    },
+    {
+      "rate_date": "2016-12-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29616
+    },
+    {
+      "rate_date": "2016-12-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29781
+    },
+    {
+      "rate_date": "2016-12-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30007
+    },
+    {
+      "rate_date": "2016-12-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30045
+    },
+    {
+      "rate_date": "2016-12-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30592
+    },
+    {
+      "rate_date": "2016-12-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30491
+    },
+    {
+      "rate_date": "2016-12-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30568
+    },
+    {
+      "rate_date": "2016-12-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30633
+    },
+    {
+      "rate_date": "2016-12-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30727
+    },
+    {
+      "rate_date": "2017-01-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30541
+    },
+    {
+      "rate_date": "2017-01-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3062
+    },
+    {
+      "rate_date": "2017-01-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30893
+    },
+    {
+      "rate_date": "2017-01-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31121
+    },
+    {
+      "rate_date": "2017-01-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31231
+    },
+    {
+      "rate_date": "2017-01-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31131
+    },
+    {
+      "rate_date": "2017-01-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31316
+    },
+    {
+      "rate_date": "2017-01-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31087
+    },
+    {
+      "rate_date": "2017-01-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31672
+    },
+    {
+      "rate_date": "2017-01-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31267
+    },
+    {
+      "rate_date": "2017-01-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3104
+    },
+    {
+      "rate_date": "2017-01-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31144
+    },
+    {
+      "rate_date": "2017-01-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3103
+    },
+    {
+      "rate_date": "2017-01-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31172
+    },
+    {
+      "rate_date": "2017-01-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31292
+    },
+    {
+      "rate_date": "2017-01-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31633
+    },
+    {
+      "rate_date": "2017-01-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31612
+    },
+    {
+      "rate_date": "2017-01-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31544
+    },
+    {
+      "rate_date": "2017-01-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31385
+    },
+    {
+      "rate_date": "2017-01-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31569
+    },
+    {
+      "rate_date": "2017-01-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31905
+    },
+    {
+      "rate_date": "2017-01-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32071
+    },
+    {
+      "rate_date": "2017-02-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31812
+    },
+    {
+      "rate_date": "2017-02-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3211
+    },
+    {
+      "rate_date": "2017-02-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31928
+    },
+    {
+      "rate_date": "2017-02-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32064
+    },
+    {
+      "rate_date": "2017-02-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31982
+    },
+    {
+      "rate_date": "2017-02-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31998
+    },
+    {
+      "rate_date": "2017-02-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3208
+    },
+    {
+      "rate_date": "2017-02-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32141
+    },
+    {
+      "rate_date": "2017-02-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32055
+    },
+    {
+      "rate_date": "2017-02-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32307
+    },
+    {
+      "rate_date": "2017-02-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32472
+    },
+    {
+      "rate_date": "2017-02-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32875
+    },
+    {
+      "rate_date": "2017-02-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32343
+    },
+    {
+      "rate_date": "2017-02-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32283
+    },
+    {
+      "rate_date": "2017-02-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32299
+    },
+    {
+      "rate_date": "2017-02-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32426
+    },
+    {
+      "rate_date": "2017-02-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32621
+    },
+    {
+      "rate_date": "2017-02-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32374
+    },
+    {
+      "rate_date": "2017-02-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32164
+    },
+    {
+      "rate_date": "2017-02-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32298
+    },
+    {
+      "rate_date": "2017-03-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32144
+    },
+    {
+      "rate_date": "2017-03-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32166
+    },
+    {
+      "rate_date": "2017-03-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31938
+    },
+    {
+      "rate_date": "2017-03-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32198
+    },
+    {
+      "rate_date": "2017-03-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32074
+    },
+    {
+      "rate_date": "2017-03-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31842
+    },
+    {
+      "rate_date": "2017-03-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31556
+    },
+    {
+      "rate_date": "2017-03-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31477
+    },
+    {
+      "rate_date": "2017-03-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31727
+    },
+    {
+      "rate_date": "2017-03-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31648
+    },
+    {
+      "rate_date": "2017-03-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31657
+    },
+    {
+      "rate_date": "2017-03-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32264
+    },
+    {
+      "rate_date": "2017-03-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32203
+    },
+    {
+      "rate_date": "2017-03-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32176
+    },
+    {
+      "rate_date": "2017-03-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32561
+    },
+    {
+      "rate_date": "2017-03-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32275
+    },
+    {
+      "rate_date": "2017-03-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32094
+    },
+    {
+      "rate_date": "2017-03-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31925
+    },
+    {
+      "rate_date": "2017-03-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32045
+    },
+    {
+      "rate_date": "2017-03-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31988
+    },
+    {
+      "rate_date": "2017-03-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31925
+    },
+    {
+      "rate_date": "2017-03-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31998
+    },
+    {
+      "rate_date": "2017-03-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3163
+    },
+    {
+      "rate_date": "2017-04-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32002
+    },
+    {
+      "rate_date": "2017-04-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31894
+    },
+    {
+      "rate_date": "2017-04-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32383
+    },
+    {
+      "rate_date": "2017-04-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32096
+    },
+    {
+      "rate_date": "2017-04-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31875
+    },
+    {
+      "rate_date": "2017-04-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31885
+    },
+    {
+      "rate_date": "2017-04-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31936
+    },
+    {
+      "rate_date": "2017-04-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31818
+    },
+    {
+      "rate_date": "2017-04-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31944
+    },
+    {
+      "rate_date": "2017-04-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32181
+    },
+    {
+      "rate_date": "2017-04-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32142
+    },
+    {
+      "rate_date": "2017-04-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31818
+    },
+    {
+      "rate_date": "2017-04-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31761
+    },
+    {
+      "rate_date": "2017-04-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31997
+    },
+    {
+      "rate_date": "2017-04-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31725
+    },
+    {
+      "rate_date": "2017-04-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31555
+    },
+    {
+      "rate_date": "2017-04-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31643
+    },
+    {
+      "rate_date": "2017-04-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31482
+    },
+    {
+      "rate_date": "2017-05-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3156
+    },
+    {
+      "rate_date": "2017-05-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31719
+    },
+    {
+      "rate_date": "2017-05-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3138
+    },
+    {
+      "rate_date": "2017-05-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31392
+    },
+    {
+      "rate_date": "2017-05-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31345
+    },
+    {
+      "rate_date": "2017-05-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3135
+    },
+    {
+      "rate_date": "2017-05-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31597
+    },
+    {
+      "rate_date": "2017-05-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31604
+    },
+    {
+      "rate_date": "2017-05-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31776
+    },
+    {
+      "rate_date": "2017-05-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32209
+    },
+    {
+      "rate_date": "2017-05-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32227
+    },
+    {
+      "rate_date": "2017-05-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32274
+    },
+    {
+      "rate_date": "2017-05-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31899
+    },
+    {
+      "rate_date": "2017-05-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30029
+    },
+    {
+      "rate_date": "2017-05-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30363
+    },
+    {
+      "rate_date": "2017-05-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30544
+    },
+    {
+      "rate_date": "2017-05-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30715
+    },
+    {
+      "rate_date": "2017-05-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30589
+    },
+    {
+      "rate_date": "2017-05-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30583
+    },
+    {
+      "rate_date": "2017-05-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3062
+    },
+    {
+      "rate_date": "2017-05-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30603
+    },
+    {
+      "rate_date": "2017-05-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30755
+    },
+    {
+      "rate_date": "2017-06-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31047
+    },
+    {
+      "rate_date": "2017-06-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30894
+    },
+    {
+      "rate_date": "2017-06-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30685
+    },
+    {
+      "rate_date": "2017-06-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30331
+    },
+    {
+      "rate_date": "2017-06-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30569
+    },
+    {
+      "rate_date": "2017-06-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30471
+    },
+    {
+      "rate_date": "2017-06-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30639
+    },
+    {
+      "rate_date": "2017-06-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30459
+    },
+    {
+      "rate_date": "2017-06-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30279
+    },
+    {
+      "rate_date": "2017-06-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30256
+    },
+    {
+      "rate_date": "2017-06-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30542
+    },
+    {
+      "rate_date": "2017-06-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30444
+    },
+    {
+      "rate_date": "2017-06-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30303
+    },
+    {
+      "rate_date": "2017-06-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30278
+    },
+    {
+      "rate_date": "2017-06-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30104
+    },
+    {
+      "rate_date": "2017-06-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30053
+    },
+    {
+      "rate_date": "2017-06-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2996
+    },
+    {
+      "rate_date": "2017-06-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30025
+    },
+    {
+      "rate_date": "2017-06-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30304
+    },
+    {
+      "rate_date": "2017-06-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30227
+    },
+    {
+      "rate_date": "2017-06-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30454
+    },
+    {
+      "rate_date": "2017-06-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30351
+    },
+    {
+      "rate_date": "2017-07-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30127
+    },
+    {
+      "rate_date": "2017-07-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30272
+    },
+    {
+      "rate_date": "2017-07-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30174
+    },
+    {
+      "rate_date": "2017-07-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30248
+    },
+    {
+      "rate_date": "2017-07-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30362
+    },
+    {
+      "rate_date": "2017-07-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30535
+    },
+    {
+      "rate_date": "2017-07-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30611
+    },
+    {
+      "rate_date": "2017-07-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30946
+    },
+    {
+      "rate_date": "2017-07-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31081
+    },
+    {
+      "rate_date": "2017-07-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31189
+    },
+    {
+      "rate_date": "2017-07-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31457
+    },
+    {
+      "rate_date": "2017-07-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31551
+    },
+    {
+      "rate_date": "2017-07-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31656
+    },
+    {
+      "rate_date": "2017-07-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31756
+    },
+    {
+      "rate_date": "2017-07-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32138
+    },
+    {
+      "rate_date": "2017-07-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31875
+    },
+    {
+      "rate_date": "2017-07-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31816
+    },
+    {
+      "rate_date": "2017-07-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31636
+    },
+    {
+      "rate_date": "2017-07-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31746
+    },
+    {
+      "rate_date": "2017-07-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31687
+    },
+    {
+      "rate_date": "2017-07-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31898
+    },
+    {
+      "rate_date": "2017-08-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32028
+    },
+    {
+      "rate_date": "2017-08-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31975
+    },
+    {
+      "rate_date": "2017-08-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32039
+    },
+    {
+      "rate_date": "2017-08-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32153
+    },
+    {
+      "rate_date": "2017-08-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31989
+    },
+    {
+      "rate_date": "2017-08-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32001
+    },
+    {
+      "rate_date": "2017-08-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31884
+    },
+    {
+      "rate_date": "2017-08-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31688
+    },
+    {
+      "rate_date": "2017-08-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31476
+    },
+    {
+      "rate_date": "2017-08-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31444
+    },
+    {
+      "rate_date": "2017-08-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31284
+    },
+    {
+      "rate_date": "2017-08-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31539
+    },
+    {
+      "rate_date": "2017-08-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31625
+    },
+    {
+      "rate_date": "2017-08-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31572
+    },
+    {
+      "rate_date": "2017-08-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3175
+    },
+    {
+      "rate_date": "2017-08-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31726
+    },
+    {
+      "rate_date": "2017-08-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31621
+    },
+    {
+      "rate_date": "2017-08-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31811
+    },
+    {
+      "rate_date": "2017-08-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31875
+    },
+    {
+      "rate_date": "2017-08-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31742
+    },
+    {
+      "rate_date": "2017-08-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31617
+    },
+    {
+      "rate_date": "2017-08-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31551
+    },
+    {
+      "rate_date": "2017-08-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31609
+    },
+    {
+      "rate_date": "2017-09-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31852
+    },
+    {
+      "rate_date": "2017-09-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31849
+    },
+    {
+      "rate_date": "2017-09-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32074
+    },
+    {
+      "rate_date": "2017-09-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3212
+    },
+    {
+      "rate_date": "2017-09-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32269
+    },
+    {
+      "rate_date": "2017-09-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32371
+    },
+    {
+      "rate_date": "2017-09-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32374
+    },
+    {
+      "rate_date": "2017-09-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3215
+    },
+    {
+      "rate_date": "2017-09-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31926
+    },
+    {
+      "rate_date": "2017-09-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31868
+    },
+    {
+      "rate_date": "2017-09-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32023
+    },
+    {
+      "rate_date": "2017-09-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.32115
+    },
+    {
+      "rate_date": "2017-09-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31986
+    },
+    {
+      "rate_date": "2017-09-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31951
+    },
+    {
+      "rate_date": "2017-09-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31872
+    },
+    {
+      "rate_date": "2017-09-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31931
+    },
+    {
+      "rate_date": "2017-09-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31962
+    },
+    {
+      "rate_date": "2017-09-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31601
+    },
+    {
+      "rate_date": "2017-09-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31429
+    },
+    {
+      "rate_date": "2017-09-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31421
+    },
+    {
+      "rate_date": "2017-09-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3137
+    },
+    {
+      "rate_date": "2017-10-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31507
+    },
+    {
+      "rate_date": "2017-10-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31685
+    },
+    {
+      "rate_date": "2017-10-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31918
+    },
+    {
+      "rate_date": "2017-10-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31932
+    },
+    {
+      "rate_date": "2017-10-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31641
+    },
+    {
+      "rate_date": "2017-10-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31602
+    },
+    {
+      "rate_date": "2017-10-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31561
+    },
+    {
+      "rate_date": "2017-10-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31534
+    },
+    {
+      "rate_date": "2017-10-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31487
+    },
+    {
+      "rate_date": "2017-10-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31479
+    },
+    {
+      "rate_date": "2017-10-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3164
+    },
+    {
+      "rate_date": "2017-10-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31477
+    },
+    {
+      "rate_date": "2017-10-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31584
+    },
+    {
+      "rate_date": "2017-10-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31506
+    },
+    {
+      "rate_date": "2017-10-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31499
+    },
+    {
+      "rate_date": "2017-10-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31313
+    },
+    {
+      "rate_date": "2017-10-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30932
+    },
+    {
+      "rate_date": "2017-10-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30904
+    },
+    {
+      "rate_date": "2017-10-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30905
+    },
+    {
+      "rate_date": "2017-10-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30307
+    },
+    {
+      "rate_date": "2017-10-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30728
+    },
+    {
+      "rate_date": "2017-10-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30579
+    },
+    {
+      "rate_date": "2017-11-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30438
+    },
+    {
+      "rate_date": "2017-11-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30607
+    },
+    {
+      "rate_date": "2017-11-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30667
+    },
+    {
+      "rate_date": "2017-11-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30361
+    },
+    {
+      "rate_date": "2017-11-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3057
+    },
+    {
+      "rate_date": "2017-11-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30774
+    },
+    {
+      "rate_date": "2017-11-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30798
+    },
+    {
+      "rate_date": "2017-11-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30601
+    },
+    {
+      "rate_date": "2017-11-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30384
+    },
+    {
+      "rate_date": "2017-11-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30516
+    },
+    {
+      "rate_date": "2017-11-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30761
+    },
+    {
+      "rate_date": "2017-11-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30511
+    },
+    {
+      "rate_date": "2017-11-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30511
+    },
+    {
+      "rate_date": "2017-11-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30689
+    },
+    {
+      "rate_date": "2017-11-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3067
+    },
+    {
+      "rate_date": "2017-11-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30686
+    },
+    {
+      "rate_date": "2017-11-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30852
+    },
+    {
+      "rate_date": "2017-11-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30947
+    },
+    {
+      "rate_date": "2017-11-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30993
+    },
+    {
+      "rate_date": "2017-11-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3105
+    },
+    {
+      "rate_date": "2017-11-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31176
+    },
+    {
+      "rate_date": "2017-11-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30643
+    },
+    {
+      "rate_date": "2017-12-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30613
+    },
+    {
+      "rate_date": "2017-12-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30772
+    },
+    {
+      "rate_date": "2017-12-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3102
+    },
+    {
+      "rate_date": "2017-12-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3094
+    },
+    {
+      "rate_date": "2017-12-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30358
+    },
+    {
+      "rate_date": "2017-12-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3055
+    },
+    {
+      "rate_date": "2017-12-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30517
+    },
+    {
+      "rate_date": "2017-12-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3013
+    },
+    {
+      "rate_date": "2017-12-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30164
+    },
+    {
+      "rate_date": "2017-12-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29965
+    },
+    {
+      "rate_date": "2017-12-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3014
+    },
+    {
+      "rate_date": "2017-12-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30451
+    },
+    {
+      "rate_date": "2017-12-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30423
+    },
+    {
+      "rate_date": "2017-12-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30408
+    },
+    {
+      "rate_date": "2017-12-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30242
+    },
+    {
+      "rate_date": "2017-12-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30123
+    },
+    {
+      "rate_date": "2017-12-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30347
+    },
+    {
+      "rate_date": "2017-12-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30216
+    },
+    {
+      "rate_date": "2017-12-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30187
+    },
+    {
+      "rate_date": "2018-01-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30541
+    },
+    {
+      "rate_date": "2018-01-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30643
+    },
+    {
+      "rate_date": "2018-01-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30888
+    },
+    {
+      "rate_date": "2018-01-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3084
+    },
+    {
+      "rate_date": "2018-01-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30838
+    },
+    {
+      "rate_date": "2018-01-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30935
+    },
+    {
+      "rate_date": "2018-01-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30787
+    },
+    {
+      "rate_date": "2018-01-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30925
+    },
+    {
+      "rate_date": "2018-01-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31153
+    },
+    {
+      "rate_date": "2018-01-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31289
+    },
+    {
+      "rate_date": "2018-01-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31117
+    },
+    {
+      "rate_date": "2018-01-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30896
+    },
+    {
+      "rate_date": "2018-01-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31116
+    },
+    {
+      "rate_date": "2018-01-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31174
+    },
+    {
+      "rate_date": "2018-01-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31315
+    },
+    {
+      "rate_date": "2018-01-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31047
+    },
+    {
+      "rate_date": "2018-01-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31321
+    },
+    {
+      "rate_date": "2018-01-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31762
+    },
+    {
+      "rate_date": "2018-01-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31766
+    },
+    {
+      "rate_date": "2018-01-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31572
+    },
+    {
+      "rate_date": "2018-01-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31622
+    },
+    {
+      "rate_date": "2018-01-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31642
+    },
+    {
+      "rate_date": "2018-02-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31551
+    },
+    {
+      "rate_date": "2018-02-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31235
+    },
+    {
+      "rate_date": "2018-02-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30965
+    },
+    {
+      "rate_date": "2018-02-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30532
+    },
+    {
+      "rate_date": "2018-02-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30791
+    },
+    {
+      "rate_date": "2018-02-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30604
+    },
+    {
+      "rate_date": "2018-02-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30496
+    },
+    {
+      "rate_date": "2018-02-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30343
+    },
+    {
+      "rate_date": "2018-02-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30345
+    },
+    {
+      "rate_date": "2018-02-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3047
+    },
+    {
+      "rate_date": "2018-02-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31035
+    },
+    {
+      "rate_date": "2018-02-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30917
+    },
+    {
+      "rate_date": "2018-02-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30928
+    },
+    {
+      "rate_date": "2018-02-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30762
+    },
+    {
+      "rate_date": "2018-02-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30719
+    },
+    {
+      "rate_date": "2018-02-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30576
+    },
+    {
+      "rate_date": "2018-02-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30844
+    },
+    {
+      "rate_date": "2018-02-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30911
+    },
+    {
+      "rate_date": "2018-02-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30883
+    },
+    {
+      "rate_date": "2018-02-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30832
+    },
+    {
+      "rate_date": "2018-03-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30627
+    },
+    {
+      "rate_date": "2018-03-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30706
+    },
+    {
+      "rate_date": "2018-03-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30694
+    },
+    {
+      "rate_date": "2018-03-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.31084
+    },
+    {
+      "rate_date": "2018-03-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3097
+    },
+    {
+      "rate_date": "2018-03-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30851
+    },
+    {
+      "rate_date": "2018-03-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30651
+    },
+    {
+      "rate_date": "2018-03-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30688
+    },
+    {
+      "rate_date": "2018-03-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30836
+    },
+    {
+      "rate_date": "2018-03-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30735
+    },
+    {
+      "rate_date": "2018-03-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30412
+    },
+    {
+      "rate_date": "2018-03-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.304
+    },
+    {
+      "rate_date": "2018-03-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30342
+    },
+    {
+      "rate_date": "2018-03-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30379
+    },
+    {
+      "rate_date": "2018-03-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30297
+    },
+    {
+      "rate_date": "2018-03-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30286
+    },
+    {
+      "rate_date": "2018-03-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30315
+    },
+    {
+      "rate_date": "2018-03-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30321
+    },
+    {
+      "rate_date": "2018-03-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30148
+    },
+    {
+      "rate_date": "2018-03-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30046
+    },
+    {
+      "rate_date": "2018-03-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30097
+    },
+    {
+      "rate_date": "2018-04-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.3021
+    },
+    {
+      "rate_date": "2018-04-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29712
+    },
+    {
+      "rate_date": "2018-04-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.30308
+    },
+    {
+      "rate_date": "2018-04-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29758
+    },
+    {
+      "rate_date": "2018-04-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29655
+    },
+    {
+      "rate_date": "2018-04-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29389
+    },
+    {
+      "rate_date": "2018-04-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29254
+    },
+    {
+      "rate_date": "2018-04-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29707
+    },
+    {
+      "rate_date": "2018-04-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29341
+    },
+    {
+      "rate_date": "2018-04-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29243
+    },
+    {
+      "rate_date": "2018-04-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29311
+    },
+    {
+      "rate_date": "2018-04-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29462
+    },
+    {
+      "rate_date": "2018-04-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29534
+    },
+    {
+      "rate_date": "2018-04-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29383
+    },
+    {
+      "rate_date": "2018-04-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.29151
+    },
+    {
+      "rate_date": "2018-04-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2902
+    },
+    {
+      "rate_date": "2018-04-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28533
+    },
+    {
+      "rate_date": "2018-04-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28751
+    },
+    {
+      "rate_date": "2018-04-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28744
+    },
+    {
+      "rate_date": "2018-04-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28806
+    },
+    {
+      "rate_date": "2018-05-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2839
+    },
+    {
+      "rate_date": "2018-05-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28305
+    },
+    {
+      "rate_date": "2018-05-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28198
+    },
+    {
+      "rate_date": "2018-05-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28229
+    },
+    {
+      "rate_date": "2018-05-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28106
+    },
+    {
+      "rate_date": "2018-05-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27983
+    },
+    {
+      "rate_date": "2018-05-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27972
+    },
+    {
+      "rate_date": "2018-05-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.28089
+    },
+    {
+      "rate_date": "2018-05-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27926
+    },
+    {
+      "rate_date": "2018-05-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27356
+    },
+    {
+      "rate_date": "2018-05-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27219
+    },
+    {
+      "rate_date": "2018-05-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27272
+    },
+    {
+      "rate_date": "2018-05-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26878
+    },
+    {
+      "rate_date": "2018-05-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.269
+    },
+    {
+      "rate_date": "2018-05-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2732
+    },
+    {
+      "rate_date": "2018-05-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27203
+    },
+    {
+      "rate_date": "2018-05-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27406
+    },
+    {
+      "rate_date": "2018-05-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27436
+    },
+    {
+      "rate_date": "2018-05-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27109
+    },
+    {
+      "rate_date": "2018-05-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26622
+    },
+    {
+      "rate_date": "2018-05-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26981
+    },
+    {
+      "rate_date": "2018-05-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26817
+    },
+    {
+      "rate_date": "2018-06-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26714
+    },
+    {
+      "rate_date": "2018-06-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2674
+    },
+    {
+      "rate_date": "2018-06-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26579
+    },
+    {
+      "rate_date": "2018-06-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26189
+    },
+    {
+      "rate_date": "2018-06-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25802
+    },
+    {
+      "rate_date": "2018-06-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26034
+    },
+    {
+      "rate_date": "2018-06-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26855
+    },
+    {
+      "rate_date": "2018-06-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27032
+    },
+    {
+      "rate_date": "2018-06-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2699
+    },
+    {
+      "rate_date": "2018-06-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27083
+    },
+    {
+      "rate_date": "2018-06-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26498
+    },
+    {
+      "rate_date": "2018-06-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26714
+    },
+    {
+      "rate_date": "2018-06-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26493
+    },
+    {
+      "rate_date": "2018-06-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26756
+    },
+    {
+      "rate_date": "2018-06-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26483
+    },
+    {
+      "rate_date": "2018-06-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26705
+    },
+    {
+      "rate_date": "2018-06-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26566
+    },
+    {
+      "rate_date": "2018-06-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26497
+    },
+    {
+      "rate_date": "2018-06-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26309
+    },
+    {
+      "rate_date": "2018-06-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25842
+    },
+    {
+      "rate_date": "2018-06-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25978
+    },
+    {
+      "rate_date": "2018-07-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25735
+    },
+    {
+      "rate_date": "2018-07-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25677
+    },
+    {
+      "rate_date": "2018-07-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25674
+    },
+    {
+      "rate_date": "2018-07-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25722
+    },
+    {
+      "rate_date": "2018-07-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25333
+    },
+    {
+      "rate_date": "2018-07-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25873
+    },
+    {
+      "rate_date": "2018-07-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25736
+    },
+    {
+      "rate_date": "2018-07-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26122
+    },
+    {
+      "rate_date": "2018-07-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25878
+    },
+    {
+      "rate_date": "2018-07-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25661
+    },
+    {
+      "rate_date": "2018-07-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25992
+    },
+    {
+      "rate_date": "2018-07-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25854
+    },
+    {
+      "rate_date": "2018-07-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25915
+    },
+    {
+      "rate_date": "2018-07-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25823
+    },
+    {
+      "rate_date": "2018-07-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26305
+    },
+    {
+      "rate_date": "2018-07-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26434
+    },
+    {
+      "rate_date": "2018-07-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26494
+    },
+    {
+      "rate_date": "2018-07-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26849
+    },
+    {
+      "rate_date": "2018-07-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26919
+    },
+    {
+      "rate_date": "2018-07-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26741
+    },
+    {
+      "rate_date": "2018-07-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26963
+    },
+    {
+      "rate_date": "2018-07-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26784
+    },
+    {
+      "rate_date": "2018-08-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26565
+    },
+    {
+      "rate_date": "2018-08-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26459
+    },
+    {
+      "rate_date": "2018-08-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26704
+    },
+    {
+      "rate_date": "2018-08-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26977
+    },
+    {
+      "rate_date": "2018-08-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26949
+    },
+    {
+      "rate_date": "2018-08-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26621
+    },
+    {
+      "rate_date": "2018-08-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26384
+    },
+    {
+      "rate_date": "2018-08-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26093
+    },
+    {
+      "rate_date": "2018-08-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25594
+    },
+    {
+      "rate_date": "2018-08-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25838
+    },
+    {
+      "rate_date": "2018-08-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25576
+    },
+    {
+      "rate_date": "2018-08-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25708
+    },
+    {
+      "rate_date": "2018-08-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25313
+    },
+    {
+      "rate_date": "2018-08-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25481
+    },
+    {
+      "rate_date": "2018-08-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25211
+    },
+    {
+      "rate_date": "2018-08-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24761
+    },
+    {
+      "rate_date": "2018-08-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24649
+    },
+    {
+      "rate_date": "2018-08-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2446
+    },
+    {
+      "rate_date": "2018-08-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24436
+    },
+    {
+      "rate_date": "2018-08-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24442
+    },
+    {
+      "rate_date": "2018-08-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24066
+    },
+    {
+      "rate_date": "2018-08-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24247
+    },
+    {
+      "rate_date": "2018-08-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.23978
+    },
+    {
+      "rate_date": "2018-09-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24257
+    },
+    {
+      "rate_date": "2018-09-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.23909
+    },
+    {
+      "rate_date": "2018-09-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.23948
+    },
+    {
+      "rate_date": "2018-09-06",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24279
+    },
+    {
+      "rate_date": "2018-09-07",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24634
+    },
+    {
+      "rate_date": "2018-09-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24549
+    },
+    {
+      "rate_date": "2018-09-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24107
+    },
+    {
+      "rate_date": "2018-09-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24207
+    },
+    {
+      "rate_date": "2018-09-13",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24101
+    },
+    {
+      "rate_date": "2018-09-14",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.23894
+    },
+    {
+      "rate_date": "2018-09-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.23847
+    },
+    {
+      "rate_date": "2018-09-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24127
+    },
+    {
+      "rate_date": "2018-09-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24015
+    },
+    {
+      "rate_date": "2018-09-20",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24321
+    },
+    {
+      "rate_date": "2018-09-21",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24539
+    },
+    {
+      "rate_date": "2018-09-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24618
+    },
+    {
+      "rate_date": "2018-09-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24266
+    },
+    {
+      "rate_date": "2018-09-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.2446
+    },
+    {
+      "rate_date": "2018-09-27",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24756
+    },
+    {
+      "rate_date": "2018-09-28",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24876
+    },
+    {
+      "rate_date": "2018-10-01",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.24763
+    },
+    {
+      "rate_date": "2018-10-02",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25092
+    },
+    {
+      "rate_date": "2018-10-03",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25813
+    },
+    {
+      "rate_date": "2018-10-04",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.25494
+    },
+    {
+      "rate_date": "2018-10-05",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26022
+    },
+    {
+      "rate_date": "2018-10-08",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26635
+    },
+    {
+      "rate_date": "2018-10-09",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26524
+    },
+    {
+      "rate_date": "2018-10-10",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26811
+    },
+    {
+      "rate_date": "2018-10-11",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26751
+    },
+    {
+      "rate_date": "2018-10-12",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26434
+    },
+    {
+      "rate_date": "2018-10-15",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26624
+    },
+    {
+      "rate_date": "2018-10-16",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26936
+    },
+    {
+      "rate_date": "2018-10-17",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26758
+    },
+    {
+      "rate_date": "2018-10-18",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27101
+    },
+    {
+      "rate_date": "2018-10-19",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27076
+    },
+    {
+      "rate_date": "2018-10-22",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26988
+    },
+    {
+      "rate_date": "2018-10-23",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27063
+    },
+    {
+      "rate_date": "2018-10-24",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26989
+    },
+    {
+      "rate_date": "2018-10-25",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26952
+    },
+    {
+      "rate_date": "2018-10-26",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26932
+    },
+    {
+      "rate_date": "2018-10-29",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.27603
+    },
+    {
+      "rate_date": "2018-10-30",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26896
+    },
+    {
+      "rate_date": "2018-10-31",
+      "base_currency": "BRL",
+      "target_currency": "USD",
+      "rate": 0.26984
+    }
+  ]
+}

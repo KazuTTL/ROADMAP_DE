@@ -7,6 +7,10 @@ __pycache__/
 output/*
 !output/.gitkeep
 
+# Raw API responses
+raw_api/*
+!raw_api/.gitkeep
+
 # Virtual environment
 .venv/
 venv/

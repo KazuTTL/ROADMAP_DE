@@ -11,6 +11,7 @@ SCHEMAS = {
     "order_items": {"cols": ("order_id", "order_item_id", "product_id", "seller_id", "shipping_limit_date", "price", "freight_value"), "non_empty": ("order_id", "order_item_id", "product_id", "seller_id", "shipping_limit_date", "price", "freight_value"), "numbers": ("order_item_id", "price", "freight_value"), "dates": ("shipping_limit_date",)},
     "payments": {"cols": ("order_id", "payment_sequential", "payment_type", "payment_installments", "payment_value"), "non_empty": ("order_id", "payment_sequential", "payment_type", "payment_installments", "payment_value"), "numbers": ("payment_sequential", "payment_installments", "payment_value")},
     "products": {"cols": ("product_id", "product_category_name", "product_name_lenght", "product_description_lenght", "product_photos_qty", "product_weight_g", "product_length_cm", "product_height_cm", "product_width_cm"), "non_empty": ("product_id",), "numbers": ("product_name_lenght", "product_description_lenght", "product_photos_qty", "product_weight_g", "product_length_cm", "product_height_cm", "product_width_cm")},
+    "exchange_rates": {"cols": ("rate_date", "base_currency", "target_currency", "rate"), "non_empty": ("rate_date", "base_currency", "target_currency", "rate"), "numbers": ("rate",), "short_dates": ("rate_date",)},
 }
 
 # 1. Doc tham so CLI
@@ -70,6 +71,13 @@ for file_path in data_files:
                 if val:
                     try:
                         datetime.strptime(val, "%Y-%m-%d %H:%M:%S")
+                    except ValueError:
+                        errors.append(f"{col} invalid date")
+            for col in schema.get("short_dates", ()):
+                val = str(row.get(col) or "").strip()
+                if val:
+                    try:
+                        datetime.strptime(val, "%Y-%m-%d")
                     except ValueError:
                         errors.append(f"{col} invalid date")
 
